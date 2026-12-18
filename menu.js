@@ -87,7 +87,7 @@ window.MENU_ITEMS = [
     "href": "10_jungmun.html",
     "names": {
       "ko": "중문면 대습이우영 사건",
-      "en": "Jungmun-myeon Daeseup Iwooyeong Incident",
+      "en": "Jungmun-myeon Daeseubiuyeong Incident",
       "zh": "中文面大习伊乌营事件",
       "ja": "中文面 大スプイウヨン事件"
     }
